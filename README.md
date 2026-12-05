@@ -32,16 +32,9 @@ keys.
    streamlit run app.py
    ```
 
-   It opens in your browser. Paste a posting and hit **Check this posting**.
+   It opens in your browser. Paste a posting and hit.
 
-## Recording the demo video (under 3 minutes)
 
-1. Paste a real scam email you received (one with a fee demand or urgency
-   pressure works best) and show the high fraud score and red flags.
-2. Paste a genuine posting from a real company's careers page and show the
-   low score.
-3. Say one line about how it works: TF-IDF turns the text into numbers,
-   logistic regression scores it, and the rule overlay explains the result.
 
 ## Files
 
